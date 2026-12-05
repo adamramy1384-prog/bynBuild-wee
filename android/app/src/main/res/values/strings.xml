@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">شريط أبيض 🤍</string>
+    <string name="accessibility_description">تعرض الشريط السفلي وتلتقط لقطة للشاشة لمعرفة لون الخلفية حول الشريط. تُحلَّل اللقطة في الذاكرة فقط، ولا تُحفظ ولا تُرسل، ولا تُقرأ النصوص.</string>
+</resources>
